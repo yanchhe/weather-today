@@ -1,0 +1,54 @@
+{
+  "name": "dsh-weather-today",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Today's weather as a session View in the DeepSeek Harness Web UI.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "weather",
+    "open-meteo"
+  ],
+  "license": "MIT",
+  "author": "yanchhe",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yanchhe/weather-today.git"
+  },
+  "homepage": "https://github.com/yanchhe/weather-today#readme",
+  "bugs": {
+    "url": "https://github.com/yanchhe/weather-today/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

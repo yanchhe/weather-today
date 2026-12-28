@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Weather Today">
+  <defs>
+    <linearGradient id="wt-sky" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#5AA7FF"/>
+      <stop offset="1" stop-color="#2E63CE"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#wt-sky)"/>
+  <g fill="#FFD15C">
+    <circle cx="42" cy="22" r="8.5"/>
+  </g>
+  <g stroke="#FFD15C" stroke-width="2.4" stroke-linecap="round">
+    <line x1="42" y1="8" x2="42" y2="11"/>
+    <line x1="56" y1="22" x2="53" y2="22"/>
+    <line x1="52" y1="12" x2="50" y2="14"/>
+    <line x1="52" y1="32" x2="50" y2="30"/>
+    <line x1="32" y1="22" x2="35" y2="22"/>
+    <line x1="32" y1="12" x2="34" y2="14"/>
+  </g>
+  <g fill="#FFFFFF" opacity="0.96">
+    <circle cx="24" cy="40" r="7.5"/>
+    <circle cx="33" cy="35.5" r="10"/>
+    <circle cx="42" cy="41" r="6.5"/>
+    <rect x="19" y="41" width="27" height="7.5" rx="3.75"/>
+  </g>
+  <g stroke="#2E63CE" stroke-width="2.6" stroke-linecap="round" opacity="0.55">
+    <line x1="26" y1="52" x2="24" y2="57"/>
+    <line x1="34" y1="52" x2="32" y2="57"/>
+    <line x1="42" y1="52" x2="40" y2="57"/>
+  </g>
+</svg>

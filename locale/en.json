@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Weather Today",
+    "description": "Adds a Weather view to a session: today's conditions, an hourly outlook, sunrise and sunset for your current city."
+  }
+}
