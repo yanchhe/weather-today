@@ -15,7 +15,7 @@ DeepSeek Harness（DSH）插件：在会话里新增一个「天气 / Weather」
 
 ## 环境要求
 
-- DeepSeek Harness `^0.3.0-rc.5`（在 `desktop` profile、DSH `0.3.0-rc.5` 上开发与验证）
+- DeepSeek Harness `^0.4.0-rc.1`（在 `desktop` profile、DSH `0.4.0-rc.1` 上验证）
 - 能出站访问 Open-Meteo 和 IP 定位服务
 
 ## 安装

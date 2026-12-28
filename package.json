@@ -1,6 +1,6 @@
 {
   "name": "dsh-weather-today",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": false,
   "type": "module",
   "description": "Today's weather as a session View in the DeepSeek Harness Web UI.",
@@ -22,7 +22,7 @@
     "url": "https://github.com/yanchhe/weather-today/issues"
   },
   "engines": {
-    "dsh": "^0.3.0-rc.5"
+    "dsh": "^0.4.0-rc.1"
   },
   "exports": {
     ".": "./index.js",
